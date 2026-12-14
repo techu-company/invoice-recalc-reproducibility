@@ -2,8 +2,8 @@
 
 Qiita / Zenn の記事「過去の請求を再計算したら、金額が変わった。それはバグなのか？」の検証コードです。
 
-- Qiita: （公開後に追記）
-- Zenn: （公開後に追記）
+- Qiita: https://qiita.com/TechU_Engineering/items/7967df68be8a0890fc1b
+- Zenn: https://zenn.dev/techu_jp/articles/0f4645606f8838
 
 記事のために TECHU Solutions が用意した架空の請求システムです。実在のシステムではなく、税務・会計上の助言でもありません。
 
@@ -71,3 +71,5 @@ A11_DB=<テスト用に作ったデータベース> bash run.sh
 ## ライセンス
 
 MIT License（`LICENSE`）
+
+`figures/` は記事で使った図（PNG）です。
