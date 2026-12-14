@@ -1,0 +1,16 @@
+PostgreSQL 16.16
+issued INV-2309: ('V1', [('A', 105, 10), ('B', 105, 10), ('C', 112, 8), ('D', 112, 8)], 36, 470)
+
+known at issue (2023-09-30 18:00+09): [('A', 105, 10), ('B', 105, 10), ('C', 112, 8), ('D', 112, 8)]
+  V1: subtotal=434 tax=36 total=470
+  V2: subtotal=434 tax=38 total=472
+
+known now (2026-12-14 10:00+09): [('A', 100, 10), ('B', 105, 10), ('C', 112, 8), ('D', 112, 8)]
+  V1: subtotal=429 tax=36 total=465
+  V2: subtotal=429 tax=37 total=466
+
+PASSED test_reproduce.py::test_e1_known_at_issue_vs_known_now
+PASSED test_reproduce.py::test_e2_same_input_same_rule_different_calculator
+PASSED test_reproduce.py::test_e2_recalculate_with_recorded_version
+PASSED test_reproduce.py::test_e3_issued_record_survives_and_adjustment_is_separate
+4 passed in <t>s
